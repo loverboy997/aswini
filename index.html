@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aswini - Cooking Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header>
+        <div class="nav">
+            <div class="brand">Aswini<span>.Cooking</span></div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Recipes</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="home">
+        <div class="wrap hero">
+            <div>
+                <h1>Hi, I’m Aswini 👩‍🍳</h1>
+                <p class="muted">
+                    Passionate home chef who loves experimenting with flavors and creating delicious recipes. I specialize in traditional Indian dishes and fusion cooking that brings joy to every plate. From quick snacks to full-course meals, I cook food that tells a story.
+                </p>
+                <img src="E:\aswini\IMG-20251224-WA0079.png" alt="Aswini Cooking Profile" style="max-width:250px; border-radius:50%; margin-top:20px;">
+                <div class="cta">
+                    <a class="btn primary" href="#projects">View Recipes</a>
+                    <a class="btn" href="#contact">Contact Me</a>
+                </div>
+            </div>
+            <div class="card">
+                <h3>What I Do</h3>
+                <p class="muted">Location: India • Passion: Cooking & Food Blogging</p>
+                <ul class="muted" style="padding-left:18px; margin:10px 0 0;">
+                    <li>Indian Traditional Dishes</li>
+                    <li>Quick & Healthy Recipes</li>
+                    <li>Fusion & Experimental Cooking</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <div class="wrap grid two">
+            <div>
+                <h2>About Me</h2>
+                <p class="muted">
+                    I believe cooking is an art that brings people together. My passion lies in preparing homemade recipes with love and creativity. I enjoy experimenting with new ingredients while staying rooted in traditional flavors.
+                </p>
+            </div>
+            <div class="card">
+                <h3>My Strengths</h3>
+                <p class="muted">• Creative plating • Perfect spice balance • Quick cooking tips • Love for healthy meals</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recipes -->
+    <section id="projects">
+        <div class="wrap">
+            <h2>Featured Recipes</h2>
+            <div class="grid three">
+                <article class="card">
+                    <h3>South Indian Thali</h3>
+                    <p>A complete traditional meal with rice, curries, sambar, rasam, and chutneys.</p>
+                </article>
+                <article class="card">
+                    <h3>Fusion Pasta</h3>
+                    <p>Italian pasta with an Indian twist — spicy, flavorful, and unforgettable.</p>
+                </article>
+                <article class="card">
+                    <h3>Quick Snacks</h3>
+                    <p>Easy-to-make snacks like samosas, sandwiches, and pakoras for any occasion.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <div class="wrap">
+            <h2>Cooking Skills</h2>
+            <div class="grid three">
+                <div class="card">
+                    <h3>Traditional Indian</h3>
+                    <p class="muted">Authentic recipes passed down through generations.</p>
+                </div>
+                <div class="card">
+                    <h3>Baking</h3>
+                    <p class="muted">Cakes, cookies, and desserts with a homemade touch.</p>
+                </div>
+                <div class="card">
+                    <h3>Fusion Dishes</h3>
+                    <p class="muted">Blending flavors from different cuisines into one dish.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <div class="wrap">
+            <h2>Contact</h2>
+            <div class="card">
+                <form onsubmit="event.preventDefault(); showMessage();">
+                    <input type="text" name="name" placeholder="Your name" required />
+                    <input type="email" name="email" placeholder="Your email" required />
+                    <textarea name="message" placeholder="Your message..." required></textarea>
+                    <button class="btn primary" type="submit">Send Message</button>
+                    <p>📧 Email: aswiniaswini10122006@gmail.com</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; <span id="y"></span> Aswini | Cooking Portfolio | All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
